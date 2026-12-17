@@ -1,6 +1,7 @@
 # Diabetes Prediction: ChatGPT vs Claude (Random Forest and XGBoost)
 
 MSc Machine Learning and Neural Networks – Individual Assignment
+
 Sruthy Shibu | Student ID: 25024661
 
 ## About
